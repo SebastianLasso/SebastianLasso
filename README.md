@@ -1,5 +1,4 @@
-![Banner de Sebastián](<img width="4128" height="1024" alt="imagen banner" src="https://github.com/user-attachments/assets/c3d4f081-5896-4644-8cd9-f12aabb062db" />
-)
+![Banner de Sebastián](https://github.com/user-attachments/assets/7e4c8b76-0a7c-4e63-8d10-7b96cd5c8222))
 
 ## ¡Hola! Soy Sebastián Lasso 👋
 
