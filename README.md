@@ -1,4 +1,4 @@
-![Banner de Sebastián](https://github.com/user-attachments/assets/7e4c8b76-0a7c-4e63-8d10-7b96cd5c8222))
+![Banner de Sebastián](https://github.com/user-attachments/assets/7e4c8b76-0a7c-4e63-8d10-7b96cd5c8222)
 
 ## ¡Hola! Soy Sebastián Lasso 👋
 
