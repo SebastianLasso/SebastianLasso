@@ -1,3 +1,6 @@
+![Banner de Sebastián](<img width="4128" height="1024" alt="imagen banner" src="https://github.com/user-attachments/assets/c3d4f081-5896-4644-8cd9-f12aabb062db" />
+)
+
 ## ¡Hola! Soy Sebastián Lasso 👋
 
 [![LinkedIn](https://img.shields.io/badge/-Sebastian%20Lasso-blue?style=social&logo=LinkedIn&logoColor=blue)](https://linkedin.com/in/sebastian-lasso-dev/)
