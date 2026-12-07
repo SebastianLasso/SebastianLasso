@@ -9,3 +9,7 @@
 - 🛡️ Certificaciones en Ciberseguridad (**Fortinet**)
 - 🛠️ Tech Stack: `.py`, `.js`, `.html`, `.css`, `.sql`
 - 🚀 Construyendo proyectos y abierto a colaboraciones tecnológicas
+
+- ### GitHub Stats
+
+- [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=SebastianLasso&theme=dracula)](https://git.io/streak-stats)
