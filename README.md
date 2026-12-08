@@ -11,6 +11,11 @@
 - 🛡️ Certificaciones en Ciberseguridad (**Fortinet**)
 - 🛠️ Tech Stack: `.py`, `.js`, `.html`, `.css`, `.sql`
 - 🚀 Construyendo proyectos y abierto a colaboraciones tecnológicas
+- 
+- ### 🚀 Proyecto Destacado
+
+- **[Contratos a la Vista](https://maoyinggomez.github.io/ContratosalaVista/)** — Explorador de contratación pública para municipios de Colombia conectado en vivo a la API de SECOP II.
+  - **Mi rol:** Diseño de interfaz (UI) y experiencia móvil para facilitar la lectura ciudadana de contratos.
 
 - ### GitHub Stats
 
