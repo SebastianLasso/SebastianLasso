@@ -11,12 +11,13 @@
 - 🛡️ Certificaciones en Ciberseguridad (**Fortinet**)
 - 🛠️ Tech Stack: `.py`, `.js`, `.html`, `.css`, `.sql`
 - 🚀 Construyendo proyectos y abierto a colaboraciones tecnológicas
-- 
-- ### 🚀 Proyecto Destacado
 
-- **[Contratos a la Vista](https://maoyinggomez.github.io/ContratosalaVista/)** — Explorador de contratación pública para municipios de Colombia conectado en vivo a la API de SECOP II.
-  - **Mi rol:** Diseño de interfaz (UI) y experiencia móvil para facilitar la lectura ciudadana de contratos.
+### Proyectos destacados
 
-- ### GitHub Stats
+- **[Báscula para pescadería](https://github.com/SebastianLasso/Bascula)** — Desarrollé una app web en Python y Flask que lee el peso por puerto serial, calcula el precio por kilo y guarda el historial en SQLite.
+- **[Contratos a la Vista](https://github.com/maoyinggomez/ContratosalaVista)** — Revisé la interfaz móvil a 375 px y propuse mejoras de legibilidad, filtros y validación de valores. [Demo](https://maoyinggomez.github.io/ContratosalaVista/) · [Mi revisión](https://github.com/maoyinggomez/ContratosalaVista/pull/3#issuecomment-7507457675) · [Mis cambios de interfaz](https://github.com/maoyinggomez/ContratosalaVista/pull/7).
+- **[Portafolio](https://github.com/SebastianLasso/portafolio)** — Construí mi sitio personal con HTML y CSS para presentar mi formación y mis proyectos.
 
-- [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=SebastianLasso&theme=dracula)](https://git.io/streak-stats)
+### GitHub Stats
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=SebastianLasso&theme=dracula)](https://git.io/streak-stats)
