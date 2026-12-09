@@ -16,7 +16,7 @@
 
 - **[Báscula para pescadería](https://github.com/SebastianLasso/Bascula)** — Desarrollé una app web en Python y Flask que lee el peso por puerto serial, calcula el precio por kilo y guarda el historial en SQLite.
 - **[Contratos a la Vista](https://github.com/maoyinggomez/ContratosalaVista)** — Revisé la interfaz móvil a 375 px y propuse mejoras de legibilidad, filtros y validación de valores. [Demo](https://maoyinggomez.github.io/ContratosalaVista/) · [Mi revisión](https://github.com/maoyinggomez/ContratosalaVista/pull/3#issuecomment-7507457675) · [Mis cambios de interfaz](https://github.com/maoyinggomez/ContratosalaVista/pull/7).
-- **[Portafolio](https://github.com/SebastianLasso/portafolio)** — Construí mi sitio personal con HTML y CSS para presentar mi formación y mis proyectos.
+- **[Portafolio](https://sebastianlasso.github.io/portafolio/)** — Construí mi sitio personal con HTML y CSS para presentar mi formación y mis proyectos. [Código](https://github.com/SebastianLasso/portafolio).
 
 ### GitHub Stats
 
