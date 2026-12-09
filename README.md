@@ -6,11 +6,10 @@
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=social&logo=Gmail&logoColor=red)](mailto:sebastianlassosevilla19@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/SebastianLasso?label=Follow&style=social)](https://github.com/SebastianLasso)
 
-- 💻 Desarrollador de Software de **Colombia** 🇨🇴
-- 🤖 Enfocado en desarrollo de aplicaciones y **automatización con IA**
-- 🛡️ Certificaciones en Ciberseguridad (**Fortinet**)
-- 🛠️ Tech Stack: `.py`, `.js`, `.html`, `.css`, `.sql`
-- 🚀 Construyendo proyectos y abierto a colaboraciones tecnológicas
+- Estudiante de Tecnología en Desarrollo de Software en la **Universidad del Valle**, con formación técnica en **Asistencia Administrativa (SENA)**.
+- Enfocado en **desarrollo web y móvil** y **automatización con IA**.
+- Trabajo con Python, JavaScript, Flutter, SQL, Git y GitHub. Uso Postman para APIs, Figma para prototipos y herramientas como Cursor y GitHub Copilot para desarrollo asistido.
+- Me interesan las metodologías ágiles y las buenas prácticas de ciberseguridad. Busco oportunidades remotas o híbridas.
 
 ### Proyectos destacados
 
